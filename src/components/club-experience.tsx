@@ -42,6 +42,9 @@ import {
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
+import buildSessionPhoto from "@/assets/club-build-session.jpg.asset.json";
+import gatheringPhoto from "@/assets/club-gathering.jpg.asset.json";
+import workshopPhoto from "@/assets/club-workshop.jpg.asset.json";
 import innotechMark from "@/assets/innotech-mark.png.asset.json";
 import shipPhotograph from "@/assets/pirate-ship.jpeg.asset.json";
 import { CompassRose } from "@/components/compass-rose";
@@ -64,6 +67,8 @@ type EventItem = {
   details: string;
   icon: LucideIcon;
   art: string;
+  photo: string;
+  photoAlt: string;
 };
 
 type JourneyStop = {
@@ -128,6 +133,8 @@ const events: EventItem[] = [
       "Bring a question you cannot stop thinking about. Together, we will sketch the problem, test a small prototype, and leave with a first route worth following.",
     icon: Compass,
     art: "chart",
+    photo: workshopPhoto.url,
+    photoAlt: "InnoTech members sharing ideas around a workshop table.",
   },
   {
     id: "currents-code",
@@ -142,6 +149,8 @@ const events: EventItem[] = [
       "Form a crew, choose a challenge, and make something useful before sundown. Designers, developers, and first-time builders are equally welcome aboard.",
     icon: Code2,
     art: "workshop",
+    photo: buildSessionPhoto.url,
+    photoAlt: "Club members collaborating around a laptop during a build session.",
   },
   {
     id: "first-build",
@@ -156,6 +165,8 @@ const events: EventItem[] = [
       "An easygoing evening of introductions, short project stories, and open tables. Come with a finished build, a half-formed thought, or simply the wish to meet other makers.",
     icon: Users,
     art: "gathering",
+    photo: gatheringPhoto.url,
+    photoAlt: "Students gathered for an InnoTech Club session.",
   },
 ];
 
@@ -563,8 +574,15 @@ function EventsSection() {
 
             return (
               <article className="event-card" key={event.id}>
-                <div className={`event-art event-art--${event.art}`} aria-hidden="true">
-                  <Icon className="event-art__icon" />
+                <div className={`event-art event-art--${event.art}`}>
+                  <img
+                    className="event-art__photo"
+                    src={event.photo}
+                    alt={event.photoAlt}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <Icon className="event-art__icon" aria-hidden="true" />
                   <span className="event-art__seal">InnoTech · 2027</span>
                 </div>
                 <div className="event-body">
