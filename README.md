@@ -6,21 +6,7 @@ Design and develop a premium, cinematic, fully interactive frontend website for 
 
 The website should feel like an exclusive pirate crew's headquarters, where technology enthusiasts, developers, innovators and creative minds come together.
 
-IMPORTANT: FRONTEND ONLY.
 
-- No backend.
-
-- No database.
-
-- No authentication integration.
-
-- No APIs.
-
-- No server-side functionality.
-
-- Use realistic dummy data wherever needed.
-
-- All interactions should work on the frontend using React state and local data.
 
 1. VISUAL DIRECTION & DESIGN PHILOSOPHY
 
@@ -670,15 +656,6 @@ Do not change the existing website functionality or introduce backend/database f
 
 This project was built with [Lovable](https://lovable.dev).
 
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/a6d20e51-1583-4d28-a2f9-ad7064c4ed93).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
 
 Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
